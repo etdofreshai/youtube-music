@@ -1,0 +1,35 @@
+{
+  "name": "youtube-music",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^6.3.5",
+    "@vitejs/plugin-react": "^4.5.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "express": "^5.1.0",
+    "better-sqlite3": "^11.9.1",
+    "nodemailer": "^7.0.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "tsx": "^4.19.4",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "@types/express": "^5.0.2",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/nodemailer": "^6.4.17",
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/cors": "^2.8.18",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.8.3"
+  }
+}
